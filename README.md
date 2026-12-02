@@ -1,2 +1,2 @@
-# prova-1p1
+# prova-lpl
 Prova Disciplina Linguagens de Programação 
